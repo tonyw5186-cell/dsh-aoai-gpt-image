@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-aoai-gpt-image",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Azure OpenAI GPT-Image generation and editing tools for DeepSeek Harness (DSH).",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bundle",
+    "azure",
+    "azure-openai",
+    "gpt-image",
+    "image-generation",
+    "image-editing"
+  ],
+  "author": "tonyw5186-cell",
+  "license": "MIT",
+  "homepage": "https://github.com/tonyw5186-cell/dsh-aoai-gpt-image#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonyw5186-cell/dsh-aoai-gpt-image.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tonyw5186-cell/dsh-aoai-gpt-image/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "session-images.js",
+    "plugin.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check plugin.js && node --check client.js && node --check session-images.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-credentials": "0.2.2-rc.3",
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

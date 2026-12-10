@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Azure GPT 图像",
+    "description": "通过 Azure OpenAI 部署生成或编辑 GPT-Image-2 与 GPT-Image-2.5 图像。结果会保存为可在 DSH 对话中查看的图像附件；编辑使用最新一条用户消息中的图片。需要配置 endpoint、部署名，以及保存在 DSH 中的 API Key。"
+  }
+}

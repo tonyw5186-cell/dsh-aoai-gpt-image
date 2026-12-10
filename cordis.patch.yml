@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-aoai-gpt-image
+      name: '@local/dsh-aoai-gpt-image'
+      config: {}

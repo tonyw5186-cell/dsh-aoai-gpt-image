@@ -1,0 +1,21 @@
+# Dependencies installed for a linked local checkout
+node_modules/
+.pnpm-store/
+
+# Logs and coverage
+*.log
+coverage/
+
+# Local secrets and environment files
+.env
+.env.*
+
+# Packed bundles and OS metadata
+*.tgz
+.DS_Store
+Thumbs.db
+
+# Editor scratch files
+.idea/
+.vscode/
+*.swp

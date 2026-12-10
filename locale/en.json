@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Azure GPT Image",
+    "description": "Generate or edit GPT-Image-2 and GPT-Image-2.5 images through an Azure OpenAI deployment. Results are saved as visible DSH image attachments; editing uses images attached to the latest user message. Requires an endpoint, a deployment name, and a DSH-stored API key."
+  }
+}
